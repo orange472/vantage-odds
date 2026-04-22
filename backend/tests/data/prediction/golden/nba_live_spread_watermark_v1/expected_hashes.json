@@ -1,0 +1,11 @@
+{
+  "backtest_report_hash": "cf3fccc820a5960a4221c9a34c5e69598ba07c71936f32cc1d3c9a696944382d",
+  "backtest_run_hash": "76768ce0f4df8ce58894c00c2dd4c6c47f9cd997cae9d86fb24cf5e9219174e9",
+  "candidate_feature_frame_hash": "c63a980354f6060de6defb05d1177b512a8a46058b1d10462edd98ea913b3083",
+  "feature_frame_hash": "4904771998cac8946b6a5036cea82280d6423179025a17af28bea5cc4c3d1b1d",
+  "feature_matrix_hash": "41a66f648b8286ee5bfccd124eef3017a40845754fa2da6fa4a6ed95b12bb63b",
+  "feature_schema_hash": "5ef0b438e4d10dad9cec26c4f142d245ff8ce0fff79bf9946c395b9741bfaaab",
+  "prediction_result_hash": "d4fde08b6bcc68979b825004bb89fed4e13dea9098a57e527e6e80d96505420d",
+  "snapshot_hash": "3958a833e24b43a82e4a0b3d6c06d6f8982e8e0bfa5e697a6b5a0055f7142073",
+  "streaming_context_hash": "3d91730be8c2b0ac0bc4d426b65a4f64ecf8180cd09cacff9b8bd98a0c5710b8"
+}

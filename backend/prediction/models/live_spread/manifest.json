@@ -1,0 +1,33 @@
+{
+  "artifact_compatibility": {
+    "min_engine_contract_version": "engine_event_envelope.fixture.v1",
+    "supported_artifact_manifest_versions": [
+      "model_artifact_manifest.v1"
+    ],
+    "supported_feature_schema_versions": [
+      "feature_schema.v1"
+    ]
+  },
+  "backtest_config_entrypoint": "prediction.models.live_spread.plugin:backtest_config",
+  "evaluation_config_entrypoint": "prediction.models.live_spread.plugin:evaluation_config",
+  "feature_builder_entrypoint": "prediction.models.live_spread.feature_builder:build_candidate_frame",
+  "label_builder_entrypoint": null,
+  "label_definitions": [
+    "home_spread_cover.final_margin_gt_threshold.v1"
+  ],
+  "model_family": "live_spread",
+  "model_version": "toy_fixture_v1",
+  "optional_context_joins": [],
+  "required_context_fields": [
+    "event_id",
+    "sport_key",
+    "market_key",
+    "side_key",
+    "side_role",
+    "line",
+    "game_state",
+    "market_state",
+    "streaming_window"
+  ],
+  "training_entrypoint": "prediction.models.live_spread.plugin:training_config"
+}

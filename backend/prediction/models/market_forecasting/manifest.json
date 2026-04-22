@@ -1,0 +1,27 @@
+{
+  "artifact_compatibility": {
+    "min_engine_contract_version": "timescale_legacy_bridge.v1",
+    "supported_artifact_manifest_versions": [],
+    "supported_feature_schema_versions": []
+  },
+  "backtest_config_entrypoint": "prediction.models.market_forecasting.plugin:backtest_config",
+  "evaluation_config_entrypoint": "prediction.models.market_forecasting.plugin:evaluation_config",
+  "feature_builder_entrypoint": "prediction.models.market_forecasting.feature_builder:build_candidate_frame",
+  "label_builder_entrypoint": "prediction.models.market_forecasting.plugin:label_builder_config",
+  "label_definitions": [
+    "future_fair_probability.logit_delta.v1"
+  ],
+  "model_family": "market_forecasting",
+  "model_version": "logit_delta_linear_v1",
+  "optional_context_joins": [],
+  "required_context_fields": [
+    "event_id",
+    "sport_key",
+    "market_key",
+    "side_key",
+    "line",
+    "market_state",
+    "streaming_window"
+  ],
+  "training_entrypoint": "prediction.models.market_forecasting.plugin:training_config"
+}

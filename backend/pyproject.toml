@@ -1,0 +1,27 @@
+[tool.ruff]
+line-length = 88  # Black's default - good balance of readability and fitting code
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "B",   # flake8-bugbear
+    "C4",  # flake8-comprehensions
+    "UP",  # pyupgrade
+]
+ignore = [
+    "E501",  # line too long (handled by line-length)
+    "E712",  # comparison to True/False (SQLAlchemy needs this)
+    "B008",  # function call in default argument (FastAPI Query/Depends pattern)
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["database", "prediction", "schemas", "services", "utils"]
+
+[tool.pyright]
+pythonVersion = "3.10"
+extraPaths = ["."]
+reportMissingImports = "warning"
+reportMissingTypeStubs = "none"

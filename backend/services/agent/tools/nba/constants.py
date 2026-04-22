@@ -1,0 +1,71 @@
+"""Column definitions for NBA data extraction."""
+
+NBA_PLAYER_STATS_COLS = [
+    "GAME_DATE",
+    "MATCHUP",
+    "WL",
+    "MIN",
+    "PTS",
+    "FGM",
+    "FGA",
+    "FG_PCT",
+    "FG3M",
+    "FG3A",
+    "FG3_PCT",
+    "FTM",
+    "FTA",
+    "FT_PCT",
+    "REB",
+    "OREB",
+    "DREB",
+    "AST",
+    "STL",
+    "BLK",
+    "TOV",
+    "PF",
+    "PLUS_MINUS",
+]
+
+NBA_ADVANCED_STATS_COLS = [
+    "GAME_DATE",
+    "MATCHUP",
+    "WL",
+    "MIN",
+    "OFF_RATING",
+    "DEF_RATING",
+    "NET_RATING",
+    "AST_PCT",
+    "AST_TO",
+    "TM_TOV_PCT",
+    "EFG_PCT",
+    "TS_PCT",
+    "USG_PCT",
+    "PACE",
+    "PIE",
+]
+
+NBA_TEAM_STATS_COLS = [
+    "GAME_DATE",
+    "MATCHUP",
+    "WL",
+    "PTS",
+    "FGM",
+    "FG_PCT",
+    "FG3M",
+    "FG3_PCT",
+    "REB",
+    "AST",
+    "STL",
+    "BLK",
+    "TOV",
+]
+
+NBA_ROSTER_COLS = [
+    "PLAYER",
+    "NUM",
+    "POSITION",
+    "HEIGHT",
+    "WEIGHT",
+    "AGE",
+    "EXP",
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "event_ts_us": 1000000,
+    "identity_key": "nba_fixture_001:metadata",
+    "normalizer_version": "fixture.normalizer.v1",
+    "ordering_quality": "exact",
+    "partition_id": 0,
+    "partition_seq": 1,
+    "payload": {
+      "away_team": "Fixture Away",
+      "away_team_id": "A",
+      "event_id": "nba_fixture_001",
+      "home_team": "Fixture Home",
+      "home_team_id": "H",
+      "league": "NBA",
+      "line": "-4.500000",
+      "lookback_seconds": 900,
+      "market_key": "nba_fixture_001:spread:full_game",
+      "market_type": "spread",
+      "payload_type": "market_metadata",
+      "season": "2025-26",
+      "season_type": "regular",
+      "side_key": "home",
+      "side_role": "home",
+      "sport_key": "basketball_nba"
+    },
+    "payload_hash": "bd9bfee88cf49eec78d2e16ff521f1cee763c723ca6485e19fd254e5d715d178",
+    "provider_ts_us": 1000000,
+    "received_ts_us": 1000100,
+    "schema_version": "engine_event_envelope.v1",
+    "source": "market_metadata",
+    "source_priority": 0
+  },
+  {
+    "event_ts_us": 2000000,
+    "identity_key": "nba_fixture_001:pregame_spread_book_a",
+    "normalizer_version": "fixture.normalizer.v1",
+    "ordering_quality": "exact",
+    "partition_id": 0,
+    "partition_seq": 2,
+    "payload": {
+      "book_count": 1,
+      "consensus_dispersion": null,
+      "current_home_spread_points": "-4.500000",
+      "event_id": "nba_fixture_001",
+      "fair_decimal_odds": {
+        "away": "2.000000",
+        "home": "2.000000"
+      },
+      "fair_odds_available": true,
+      "fair_probabilities": {
+        "away": "0.500000000000",
+        "home": "0.500000000000"
+      },
+      "fair_probability_ci_hi": {},
+      "fair_probability_ci_lo": {},
+      "grade": "C",
+      "grade_score": "0.550000000000",
+      "home_cover_threshold_points": "4.500000",
+      "is_ambiguous": false,
+      "is_suspended": false,
+      "market_exclusion_flags": [],
+      "market_key": "nba_fixture_001:spread:full_game",
+      "mean_decay": "1.000000000000",
+      "n_complete": 1,
+      "n_eff": "1.000000000000",
+      "payload_type": "odds_tick",
+      "quotes": [
+        {
+          "american_odds": -110,
+          "book_id": "book_a",
+          "decimal_odds": "1.909091",
+          "fair_probability": "0.500000000000",
+          "is_exchange": false,
+          "is_stale": false,
+          "outcome_id": "home",
+          "side_key": "home"
+        },
+        {
+          "american_odds": -110,
+          "book_id": "book_a",
+          "decimal_odds": "1.909091",
+          "fair_probability": "0.500000000000",
+          "is_exchange": false,
+          "is_stale": false,
+          "outcome_id": "away",
+          "side_key": "away"
+        }
+      ],
+      "stale_book_count": 0
+    },
+    "payload_hash": "15cc79f77b5527a9e2a90c3b0c8d33d65a1ed3c69d39f641ae39368f1f96be4c",
+    "provider_ts_us": 2000000,
+    "received_ts_us": 2000100,
+    "schema_version": "engine_event_envelope.v1",
+    "source": "odds",
+    "source_priority": 1
+  },
+  {
+    "event_ts_us": 10000000,
+    "identity_key": "nba_fixture_001:pbp_q4_300",
+    "normalizer_version": "fixture.normalizer.v1",
+    "ordering_quality": "exact",
+    "partition_id": 0,
+    "partition_seq": 3,
+    "payload": {
+      "clock_seconds_remaining": 300,
+      "event_id": "nba_fixture_001",
+      "is_overtime": false,
+      "payload_type": "pbp_state",
+      "period": 4,
+      "possession_team_id": null,
+      "score_away": 88,
+      "score_home": 90,
+      "sport_key": "basketball_nba",
+      "status": "live"
+    },
+    "payload_hash": "ae39d3a12a0c816c481aa6bd3e78ba0b9a45e30f60d99bef01ac58fc00943c5b",
+    "provider_ts_us": 10000000,
+    "received_ts_us": 10100000,
+    "schema_version": "engine_event_envelope.v1",
+    "source": "play_by_play",
+    "source_priority": 2
+  },
+  {
+    "event_ts_us": 9900000,
+    "identity_key": "nba_fixture_001:late_spread_correction",
+    "normalizer_version": "fixture.normalizer.v1",
+    "ordering_quality": "exact",
+    "partition_id": 0,
+    "partition_seq": 4,
+    "payload": {
+      "book_count": 1,
+      "consensus_dispersion": null,
+      "current_home_spread_points": "-5.500000",
+      "event_id": "nba_fixture_001",
+      "fair_decimal_odds": {
+        "away": "2.000000",
+        "home": "2.000000"
+      },
+      "fair_odds_available": true,
+      "fair_probabilities": {
+        "away": "0.500000000000",
+        "home": "0.500000000000"
+      },
+      "fair_probability_ci_hi": {},
+      "fair_probability_ci_lo": {},
+      "grade": "C",
+      "grade_score": "0.550000000000",
+      "home_cover_threshold_points": "5.500000",
+      "is_ambiguous": false,
+      "is_suspended": false,
+      "market_exclusion_flags": [],
+      "market_key": "nba_fixture_001:spread:full_game",
+      "mean_decay": "1.000000000000",
+      "n_complete": 1,
+      "n_eff": "1.000000000000",
+      "payload_type": "odds_tick",
+      "quotes": [
+        {
+          "american_odds": -110,
+          "book_id": "book_a",
+          "decimal_odds": "1.909091",
+          "fair_probability": "0.500000000000",
+          "is_exchange": false,
+          "is_stale": false,
+          "outcome_id": "home",
+          "side_key": "home"
+        },
+        {
+          "american_odds": -110,
+          "book_id": "book_a",
+          "decimal_odds": "1.909091",
+          "fair_probability": "0.500000000000",
+          "is_exchange": false,
+          "is_stale": false,
+          "outcome_id": "away",
+          "side_key": "away"
+        }
+      ],
+      "stale_book_count": 0
+    },
+    "payload_hash": "948fa1e1c6a65883e847b146ac33b7795037879247a534b9c60c550a615bd186",
+    "provider_ts_us": 9900000,
+    "received_ts_us": 10700000,
+    "schema_version": "engine_event_envelope.v1",
+    "source": "odds",
+    "source_priority": 1
+  },
+  {
+    "event_ts_us": 20000000,
+    "identity_key": "nba_fixture_001:terminal_result",
+    "normalizer_version": "fixture.normalizer.v1",
+    "ordering_quality": "exact",
+    "partition_id": 0,
+    "partition_seq": 5,
+    "payload": {
+      "event_id": "nba_fixture_001",
+      "final_score_away": 96,
+      "final_score_home": 102,
+      "payload_type": "terminal_result",
+      "sport_key": "basketball_nba",
+      "status": "final"
+    },
+    "payload_hash": "ae2c67a64e24733c273fecde3feed2a830b8135a613bb036c739222b26ee52f9",
+    "provider_ts_us": 20000000,
+    "received_ts_us": 20100000,
+    "schema_version": "engine_event_envelope.v1",
+    "source": "play_by_play",
+    "source_priority": 2
+  }
+]

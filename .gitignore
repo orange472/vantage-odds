@@ -1,0 +1,86 @@
+# VSCode settings
+.vscode/
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+app-example
+
+# generated native folders
+/ios
+/android
+
+*.env
+*.db
+
+# backend
+__pycache__
+*.pyc
+*.pyo
+*.db-shm
+*.db-wal
+*.pytest_cache
+
+# Backend cache & generated data
+backend/cache/
+backend/clients/cache/
+backend/services/ticker_service/cache/
+artifacts/
+!backend/prediction/artifacts/
+!backend/prediction/artifacts/**
+data/resolver_cache/
+
+# Backend logs & temporary files
+backend/logs/
+backend/migrations/
+backend/openapi.json
+backend/tests/data/bolt_odds/
+backend/verify.log
+backend/tests/data/profiling/
+
+# Development scripts and documents
+debug/
+deprecated/
+docs/*
+scripts/
+
+# Users' specific agent pipelines
+AGENTS.md
+.codex
+.claude
+
+# Hide C++ engine build
+engine/build/

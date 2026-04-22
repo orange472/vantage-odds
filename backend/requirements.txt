@@ -1,0 +1,40 @@
+# ---------------- Web/API ----------------
+fastapi
+pydantic
+uvicorn
+websockets
+httpx[http2]
+
+# ---------------- Async / Infra ----------------
+asyncpg
+redis
+tenacity
+orjson
+psutil
+
+# ---------------- Database ----------------
+sqlalchemy
+greenlet
+
+# ---------------- Data / Quant ----------------
+numpy
+pandas
+scipy
+statsmodels
+numba
+scikit-learn>=1.4
+matplotlib
+seaborn
+nba_api
+nfl_data_py
+
+# ---------------- Utilities ----------------
+python-dotenv
+cryptography
+rich
+rapidfuzz
+google-genai
+
+# ---------------- Testing ----------------
+pytest
+pytest-asyncio

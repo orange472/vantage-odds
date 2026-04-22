@@ -1,0 +1,2 @@
+"""Versioned prediction contract models."""
+
